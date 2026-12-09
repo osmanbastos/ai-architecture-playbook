@@ -9,8 +9,8 @@ Each record captures one significant decision for the [ExampleCo Support Assista
 | [0001](0001-llm-provider-strategy.md) | Use a provider-agnostic gateway with a primary and a fallback LLM provider | Accepted |
 | [0002](0002-orchestration-build-vs-buy.md) | Build a thin code-first orchestration layer instead of adopting a low-code platform or a heavy framework | Accepted |
 | [0003](0003-llm-cost-control.md) | Control LLM cost with gateway-enforced tenant budgets, model tiering and caching | Accepted |
-| 0004 | Multi-tenancy model for the assistant | Planned |
-| 0005 | Evaluation strategy and quality gates | Planned |
+| [0004](0004-multi-tenancy-model.md) | Pool tenants on shared services with defence-in-depth isolation, and offer a dedicated data plane as a tier | Accepted |
+| [0005](0005-evaluation-strategy.md) | Gate releases on a layered evaluation suite: retrieval metrics, calibrated LLM-as-judge and adversarial security tests | Accepted |
 
 ## How to add a record
 

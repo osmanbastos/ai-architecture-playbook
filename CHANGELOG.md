@@ -12,6 +12,8 @@ All notable changes to this repository are documented here. The format follows [
 - ADR 0001: provider-agnostic LLM gateway with primary and fallback providers.
 - ADR 0002: thin code-first orchestration instead of low-code or a heavy framework.
 - ADR 0003: LLM cost control with tenant budgets, model tiering and caching.
+- ADR 0004: pooled multi-tenancy with defence-in-depth isolation and a dedicated data plane tier.
+- ADR 0005: layered evaluation suite with retrieval metrics, calibrated LLM-as-judge and adversarial security tests.
 - Security policy, contributing guide with the change documentation rule, and pull request template.
 - CI: markdown lint, em dash guard, link check, secret scan, and a changelog check on pull requests.
 - Dependabot updates for SHA-pinned GitHub Actions.

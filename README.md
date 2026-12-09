@@ -59,8 +59,10 @@ More detail:
 | [0001](adr/0001-llm-provider-strategy.md) | Use a provider-agnostic gateway with a primary and a fallback LLM provider |
 | [0002](adr/0002-orchestration-build-vs-buy.md) | Build a thin code-first orchestration layer instead of a low-code platform or a heavy framework |
 | [0003](adr/0003-llm-cost-control.md) | Control LLM cost with gateway-enforced tenant budgets, model tiering and caching |
+| [0004](adr/0004-multi-tenancy-model.md) | Pool tenants on shared services with defence-in-depth isolation, and offer a dedicated data plane as a tier |
+| [0005](adr/0005-evaluation-strategy.md) | Gate releases on a layered evaluation suite: retrieval metrics, calibrated LLM-as-judge and adversarial security tests |
 
-The full index, including planned records, is in [adr/README.md](adr/README.md). New records start from the [template](adr/0000-template.md).
+The full index is in [adr/README.md](adr/README.md). New records start from the [template](adr/0000-template.md).
 
 ## How to read this repository
 
@@ -102,8 +104,12 @@ GitHub renders the Mermaid diagrams natively.
 
 - **One fictional system** keeps decisions concrete, at the price of being less general. The context document states the constraints, so readers can judge when a decision would not transfer to their case.
 - **Mermaid instead of Structurizr**: renders on GitHub with no tooling, but C4 support in Mermaid is still limited in layout control. If the model grows, I would move to Structurizr DSL and generate the diagrams.
-- **Next decisions**: ADR 0004 multi-tenancy model and ADR 0005 evaluation strategy, followed by a dedicated threat model of the assistant (STRIDE per container, plus the OWASP Top 10 for LLM applications as a checklist).
+- **Next**: a dedicated threat model of the assistant (STRIDE per container, plus the OWASP Top 10 for LLM applications as a checklist).
 - **Later**: long-form trade-off write-ups in `docs/tradeoffs/`, and a decision log that links each ADR to the code that implements it in the other repositories.
+
+## Contributing
+
+Every change must be documented: a changelog entry, a complete pull request description and, for decisions, an ADR. See [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 
