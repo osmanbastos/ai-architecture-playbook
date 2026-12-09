@@ -43,7 +43,7 @@ C4Container
 ## Container to repository map
 
 | Container | Repository | Security responsibilities |
-|---|---|---|
+| --- | --- | --- |
 | Assistant API | `mcp-agent-toolkit` | Authentication, tenant resolution from token, input size and content limits |
 | Orchestrator and guardrails | `mcp-agent-toolkit` | Tool allow-list, prompt-injection handling, output validation, human handoff |
 | Retrieval service | `rag-eval-lab` | Tenant filter enforced in the query layer and by row-level security |

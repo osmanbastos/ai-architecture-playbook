@@ -71,7 +71,7 @@ Provider-side limits (option 2) and prompt optimisation (option 3) are kept as *
 ## Security considerations
 
 | Threat | Likelihood and impact | Mitigation | Residual risk |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Denial-of-wallet through automated requests | High / High | Per-user and per-tenant rate limits, hard budget limits, anomaly alerts on spend velocity | Low |
 | Cache leaks one tenant's answer to another | Medium / Very high | Cache key always includes tenant ID and a hash of the full prompt; no cross-tenant cache; responses with personal data are not cached | Low |
 | Cache poisoning | Low / High | Only gateway writes to the cache; entries expire; cache can be purged per tenant | Low |

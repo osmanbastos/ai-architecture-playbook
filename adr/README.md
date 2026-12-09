@@ -5,7 +5,7 @@ Each record captures one significant decision for the [ExampleCo Support Assista
 ## Index
 
 | ADR | Title | Status |
-|---|---|---|
+| --- | --- | --- |
 | [0001](0001-llm-provider-strategy.md) | Use a provider-agnostic gateway with a primary and a fallback LLM provider | Accepted |
 | [0002](0002-orchestration-build-vs-buy.md) | Build a thin code-first orchestration layer instead of adopting a low-code platform or a heavy framework | Accepted |
 | [0003](0003-llm-cost-control.md) | Control LLM cost with gateway-enforced tenant budgets, model tiering and caching | Accepted |

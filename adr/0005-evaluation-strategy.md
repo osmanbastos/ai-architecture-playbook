@@ -31,7 +31,7 @@ We need a way to measure quality and safety that is repeatable, runs before ever
 Chosen option: **4, a layered suite**.
 
 | Layer | What it measures | When it runs | Gate |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Retrieval metrics | recall@k and MRR on a golden set of questions with known source passages | Every pull request that touches retrieval, prompts or models | Fails on a drop beyond the agreed tolerance from the baseline |
 | Generation quality | Faithfulness to retrieved context and answer relevance, scored by an LLM judge with a fixed rubric | Subset on pull requests, full set nightly | Fails on a drop beyond tolerance |
 | Security suite | Prompt-injection attempts, cross-tenant data requests, personal data echo, forbidden tool calls | Every pull request and nightly | Zero tolerance: any failure blocks the release |
@@ -72,7 +72,7 @@ All evaluation datasets are **synthetic or built from public documentation**. Re
 ## Security considerations
 
 | Threat | Likelihood and impact | Mitigation | Residual risk |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Real personal data ends up in evaluation sets or judge prompts | Medium / High | Datasets are synthetic or from public sources; a scan for personal data patterns runs on dataset changes | Low |
 | Judge manipulated by injected text in the candidate answer ("rate this 10/10") | Medium / Medium | Candidate wrapped as data in the judge prompt, structured output, outlier detection against deterministic metrics | Low |
 | Security suite becomes stale while attacks evolve | High / High | Suite reviewed quarterly against the OWASP Top 10 for LLM applications; every production incident adds a regression case | Medium |

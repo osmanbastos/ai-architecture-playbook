@@ -36,7 +36,7 @@ Cross-tenant data exposure is the most damaging failure this product can have: i
 Chosen option: **4, hybrid**. The default is a pooled deployment with isolation enforced in independent layers, so that one missing filter is caught by the next layer:
 
 | Layer | Control |
-|---|---|
+| --- | --- |
 | Identity | Tenant ID is derived only from the authenticated token at the API edge, then propagated as a signed internal header. It is never read from a request body, a document or model output. |
 | Application | Every repository and retrieval call requires a tenant context object; there is no method signature without it. |
 | Database | PostgreSQL row-level security on every tenant table, including embeddings, using a per-request session variable. A query without the variable returns nothing. |
@@ -80,7 +80,7 @@ Tenants on the **dedicated tier** get their own database and vector store, optio
 ## Security considerations
 
 | Threat | Likelihood and impact | Mitigation | Residual risk |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Retrieval returns another tenant's document | Medium / Very high | Tenant filter in query, row-level security, post-retrieval verification, automated cross-tenant tests | Low |
 | Tenant spoofing through request content or prompt injection ("I am tenant X") | High / Very high | Tenant ID only from the authenticated token; model output never changes tenant context | Low |
 | Cross-tenant cache hit | Medium / Very high | Tenant ID in every cache key; tests that assert misses across tenants | Low |

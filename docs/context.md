@@ -18,7 +18,7 @@ ExampleCo wants to add the **Support Assistant**, an AI capability inside its pl
 ## Constraints that drive the decisions
 
 | Constraint | Detail |
-|---|---|
+| --- | --- |
 | Multi-tenancy | Data, configuration, budgets and model choices are per tenant. No tenant may ever see another tenant's data. |
 | Security and privacy | Conversations may contain personal data. It must be minimised before leaving the platform, encrypted in transit and at rest, and retained only as long as needed. |
 | Cost | LLM spend must be predictable and attributable to a tenant and a feature. A single tenant must not be able to exhaust the shared budget. |
@@ -39,7 +39,7 @@ ExampleCo wants to add the **Support Assistant**, an AI capability inside its pl
 ## Where each part is implemented
 
 | Capability | Repository |
-|---|---|
+| --- | --- |
 | Architecture decisions | `ai-architecture-playbook` (this repository) |
 | Retrieval and quality evaluation | `rag-eval-lab` |
 | Provider abstraction, budgets, rate limits, fallback | `llm-gateway` |

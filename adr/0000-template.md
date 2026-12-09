@@ -47,7 +47,7 @@ Chosen option: **Option X**, because it best satisfies drivers 1 and 3 while kee
 This section is mandatory. "Not applicable" is accepted only with a one-line justification.
 
 | Threat | Likelihood and impact | Mitigation | Residual risk |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | For example: prompt injection through retrieved content | High / High | Treat retrieved text as data, tool allow-list | Low |
 
 Also state: which data crosses which trust boundary, which secrets are involved and where they live, and what is logged for audit.

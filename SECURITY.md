@@ -16,7 +16,7 @@ Relevant concerns for this repository are:
 ## Controls in place
 
 | Risk | Control |
-|---|---|
+| --- | --- |
 | Secrets in commits | `.gitignore` blocks `.env` and key files; gitleaks scans the full history on every push and pull request |
 | Third-party Actions tampering | Every Action is pinned to a full commit SHA, not a mutable tag; Dependabot proposes updates |
 | Excessive CI privileges | Workflow runs with `permissions: contents: read` only |

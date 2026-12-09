@@ -72,7 +72,7 @@ A cloud marketplace (option 2) can still sit **behind** the gateway as one of it
 ## Security considerations
 
 | Threat | Likelihood and impact | Mitigation | Residual risk |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Provider key leaked from an application service | Medium / High | Keys live only in the gateway, loaded from a secrets manager at runtime, rotated on a schedule | Low |
 | Personal data sent to a third-party provider | High / High | Redaction and tokenisation in the gateway before egress; providers chosen with zero or limited retention terms | Medium: redaction is probabilistic, so prompts are also minimised at the source |
 | Tenant A's traffic billed or logged as tenant B | Low / High | Tenant identity comes from a signed internal header set by the API layer, never from the prompt | Low |

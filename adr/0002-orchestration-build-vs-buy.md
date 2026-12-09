@@ -71,7 +71,7 @@ Low-code platforms remain acceptable for **non-critical back-office automations*
 ## Security considerations
 
 | Threat | Likelihood and impact | Mitigation | Residual risk |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Prompt injection causes an unauthorised tool call | High / High | Tool allow-list per tenant and role checked in code before execution; retrieved text marked as data; side-effecting tools require human confirmation | Medium: injection cannot be fully prevented, so impact is limited by permissions |
 | Confused deputy: tool runs with platform privileges | Medium / High | Tool servers receive the end user's scoped token, never a platform-wide credential | Low |
 | Guardrail silently removed by a flow edit | Low / High | Guardrails are code with tests; branch protection and required review on the main branch | Low |

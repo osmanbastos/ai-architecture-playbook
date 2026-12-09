@@ -55,7 +55,7 @@ More detail:
 ## Decisions
 
 | ADR | Decision |
-|---|---|
+| --- | --- |
 | [0001](adr/0001-llm-provider-strategy.md) | Use a provider-agnostic gateway with a primary and a fallback LLM provider |
 | [0002](adr/0002-orchestration-build-vs-buy.md) | Build a thin code-first orchestration layer instead of a low-code platform or a heavy framework |
 | [0003](adr/0003-llm-cost-control.md) | Control LLM cost with gateway-enforced tenant budgets, model tiering and caching |
@@ -83,7 +83,7 @@ GitHub renders the Mermaid diagrams natively.
 ## Quality bar
 
 | Item | Where |
-|---|---|
+| --- | --- |
 | Architecture diagrams as code | [docs/diagrams](docs/diagrams) (Mermaid C4) |
 | ADRs with alternatives considered | [adr](adr) |
 | CI with status badge | [docs-ci workflow](.github/workflows/docs-ci.yml): markdown lint, em dash guard, link check, secret scan |
@@ -94,7 +94,7 @@ GitHub renders the Mermaid diagrams natively.
 ## Related repositories
 
 | Repository | Implements |
-|---|---|
+| --- | --- |
 | `rag-eval-lab` | Retrieval, golden test set, quality gates in CI |
 | `llm-gateway` | ADR 0001 and ADR 0003: provider abstraction, budgets, rate limits, fallback |
 | `event-driven-hexagonal-reference` | Outbox, sagas, idempotent consumers for handoff and audit events |

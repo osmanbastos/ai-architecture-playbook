@@ -40,7 +40,7 @@ C4Context
 ## Security reading of this diagram
 
 | Boundary crossing | Main threat | Mitigation |
-|---|---|---|
+| --- | --- | --- |
 | End user to assistant | Prompt injection, abuse, data exfiltration through crafted questions | Input limits, rate limits per tenant and user, injection-aware prompting, output filtering |
 | Assistant to hosted LLM | Personal data leaving the platform, provider retention | Redaction before egress, zero-retention agreements where available, provider keys in a secrets manager |
 | Assistant to tenant systems | Confused deputy: the model acting with more rights than the user | Tools run with the end user's scope, allow-list per tenant, human confirmation for side effects |

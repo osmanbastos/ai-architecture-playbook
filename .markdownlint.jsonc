@@ -4,5 +4,7 @@
   // Allow inline HTML for details/summary blocks.
   "MD033": { "allowed_elements": ["details", "summary", "br"] },
   // ADRs repeat headings such as "Pros" and "Cons" under different options.
-  "MD024": { "siblings_only": true }
+  "MD024": { "siblings_only": true },
+  // Tables use single spaces around pipes: "| a | b |" and "| --- | --- |".
+  "MD060": { "style": "compact" }
 }
