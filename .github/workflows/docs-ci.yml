@@ -53,6 +53,31 @@ jobs:
           args: --no-progress --include-fragments "./**/*.md"
           fail: true
 
+  changelog:
+    name: Changelog updated
+    # Every change must be documented (see CONTRIBUTING.md). Bot updates and
+    # pull requests labelled skip-changelog are exempt.
+    if: >-
+      github.event_name == 'pull_request' &&
+      github.actor != 'dependabot[bot]' &&
+      !contains(github.event.pull_request.labels.*.name, 'skip-changelog')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Require a CHANGELOG.md change
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          if ! git diff --name-only "origin/${BASE_REF}...HEAD" | grep -qx 'CHANGELOG.md'; then
+            echo "::error file=CHANGELOG.md::Add an entry under Unreleased describing this change. See CONTRIBUTING.md."
+            exit 1
+          fi
+
   secrets:
     name: Secret scan
     runs-on: ubuntu-latest
