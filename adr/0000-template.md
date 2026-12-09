@@ -1,6 +1,6 @@
 # ADR NNNN: Short title in the imperative, for example "Route all LLM calls through a gateway"
 
-- **Status**: Proposed | Accepted | Deprecated | Superseded by [ADR NNNN](NNNN-file.md)
+- **Status**: Proposed | Accepted | Deprecated | Superseded by ADR NNNN (link to the superseding record)
 - **Date**: YYYY-MM-DD
 - **Deciders**: roles, not names (for example "platform architect, security lead")
 - **Related**: links to other ADRs, diagrams or repositories
