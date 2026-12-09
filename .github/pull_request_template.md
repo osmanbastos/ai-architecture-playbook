@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-file MD041 -->
 ## What
 
 <!-- One or two sentences a non-author understands. -->
@@ -26,6 +27,7 @@
 
 - [ ] No secrets, tokens or credentials, including in examples
 - [ ] No real company, client, employer or personal data; ExampleCo and synthetic data only
+- [ ] Any new storage, cache, log or retrieval path keeps tenant isolation (see ADR 0004)
 - [ ] New or changed GitHub Actions are pinned to a commit SHA with least-privilege permissions
 
 ## Checks
