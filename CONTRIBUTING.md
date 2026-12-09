@@ -7,7 +7,7 @@ Thank you for helping improve this playbook. The single most important rule: **e
 Every pull request must include all of the following. CI enforces the changelog; reviewers enforce the rest.
 
 | What | Where | When |
-|---|---|---|
+| --- | --- | --- |
 | Changelog entry | [CHANGELOG.md](CHANGELOG.md), under `Unreleased` | Every change, no exceptions except the `skip-changelog` label for pure CI maintenance by bots |
 | Pull request description | The [PR template](.github/pull_request_template.md), every section filled in | Every pull request |
 | Architecture decision record | A new file in [adr/](adr/README.md), from the [template](adr/0000-template.md) | Any change to a decision, a new decision, or a change that contradicts an accepted ADR |
@@ -29,8 +29,10 @@ Every pull request must include all of the following. CI enforces the changelog;
 4. Run the local checks:
 
    ```bash
-   npx markdownlint-cli2 "**/*.md"
+   npx markdownlint-cli2@0.24.2 "**/*.md"
    ```
+
+   The version is pinned to the one bundled in the CI action, so local and CI results match. When Dependabot updates `markdownlint-cli2-action`, update this version in the same pull request.
 
 5. Open a pull request, fill in the template, and wait for CI to pass and for one review.
 

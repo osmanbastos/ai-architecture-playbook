@@ -34,7 +34,7 @@
 
 <!-- What you ran, and what you did not verify. -->
 
-- [ ] `npx markdownlint-cli2 "**/*.md"` passes locally
+- [ ] `npx markdownlint-cli2@0.24.2 "**/*.md"` passes locally
 - [ ] Mermaid diagrams render in the GitHub preview
 - Not verified:
 

@@ -75,7 +75,7 @@ The full index is in [adr/README.md](adr/README.md). New records start from the 
 This repository is documentation only, so there is nothing to run. To check it locally the same way CI does:
 
 ```bash
-npx markdownlint-cli2 "**/*.md"
+npx markdownlint-cli2@0.24.2 "**/*.md"
 ```
 
 GitHub renders the Mermaid diagrams natively.

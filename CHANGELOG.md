@@ -17,3 +17,7 @@ All notable changes to this repository are documented here. The format follows [
 - Security policy, contributing guide with the change documentation rule, and pull request template.
 - CI: markdown lint, em dash guard, link check, secret scan, and a changelog check on pull requests.
 - Dependabot updates for SHA-pinned GitHub Actions.
+
+### Fixed
+
+- Markdown tables use the compact separator style required by rule MD060, and the local lint command is pinned to the linter version used in CI.
