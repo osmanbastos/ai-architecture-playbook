@@ -1,0 +1,8 @@
+{
+  // Long lines are normal in prose and tables.
+  "MD013": false,
+  // Allow inline HTML for details/summary blocks.
+  "MD033": { "allowed_elements": ["details", "summary", "br"] },
+  // ADRs repeat headings such as "Pros" and "Cons" under different options.
+  "MD024": { "siblings_only": true }
+}
